@@ -3,291 +3,340 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QuoteLock | Lead &amp; Quote Automation for Australian Roofers &amp; Renovators</title>
-  <meta name="description" content="Stop losing $15,000+ jobs up on a ladder. QuoteLock texts missed callers back in 10 seconds, chases cold estimates, and connects to ServiceM8, Tradify &amp; Simpro via Zapier/Make." />
-  <link rel="canonical" href="https://quotelock-website.vercel.app/" />
+  <title>TradeLoop | Stop Losing Roofing Jobs While You’re Up on the Roof</title>
+  <meta name="description" content="TradeLoop automatically texts missed callers in 10 seconds, chases cold quotes, and books inspections for Australian roofers and renovators—done for you in 7 days." />
+  <link rel="canonical" href="https://tradeloop.com.au/" />
   <meta property="og:locale" content="en_AU" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="QuoteLock | Never Lose a $15,000+ Job Up on a Ladder" />
+  <meta property="og:title" content="TradeLoop | Every Lead Loops Back Into a Booked Job" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "QuoteLock",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, iOS, Android",
-    "areaServed": { "@type": "Country", "name": "Australia" },
-    "offers": { "@type": "AggregateOffer", "priceCurrency": "AUD", "lowPrice": "297", "highPrice": "997" }
-  }
-  </script>
   <script defer src="/_vercel/speed-insights/script.js" data-sdkn="@vercel/speed-insights" data-sdkv="2.1.0"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-container">
-      <a href="/" class="logo" aria-label="QuoteLock Home">
-        <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
-        <span class="logo-text">Quote<span>Lock</span></span>
+      <a href="/" class="logo" aria-label="TradeLoop Home">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M4 14L16 5L28 14" stroke="#F97316" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23.5 18.5A8 8 0 1 1 19 11.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+          <polygon points="21,8 22,13 17,12" fill="#F97316"/>
+        </svg>
+        <span class="logo-text">Trade<span>Loop</span></span>
       </a>
       <nav class="nav-links" id="nav-links">
         <a href="/how-it-works">How It Works</a>
-        <a href="/integrations">Integrations</a>
         <a href="/pricing">Pricing</a>
         <a href="/faq">FAQ</a>
-        <a href="/book-demo" class="btn btn-primary btn-sm nav-mobile-cta">Book a 10-Min Demo</a>
+        <a href="/about">About</a>
+        <a href="/book-demo" class="btn btn-orange btn-sm nav-mobile-cta">Book a Free 10-Min Demo</a>
       </nav>
       <div class="nav-actions">
-        <a href="/book-demo" class="btn btn-primary btn-sm">Book a 10-Min Demo</a>
+        <a href="/book-demo" class="btn btn-orange btn-sm">Book a Free 10-Min Demo</a>
         <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="hero blueprint-bg">
+    <!-- Hero -->
+    <section class="band-dark hero">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">Built for Australian Roofers &amp; Home Renovation Contractors</p>
-          <h1>Stop Losing <span class="text-gradient">$15,000+ Jobs</span> Every Time You’re Up on a Ladder.</h1>
+          <span class="kicker">Built for Australian Roofers &amp; Renovators</span>
+          <h1>Stop Losing Roofing Jobs <span>While You’re Up on the Roof</span></h1>
           <p class="hero-sub">
-            QuoteLock is the done-for-you lead and quote system that automatically texts missed callers back in 10 seconds, chases cold estimates, and fills your calendar with high-margin inspections—without you sitting at a computer.
+            TradeLoop automatically texts missed callers back in 10 seconds, chases cold quotes, and fills your inspection calendar—all done for you, in under a week.
           </p>
           <div class="hero-cta-group">
-            <a href="/book-demo" class="btn btn-primary btn-lg">Book Your Free 10-Minute Walkthrough →</a>
-            <a href="/how-it-works" class="btn btn-secondary-dark btn-lg">See How It Works</a>
+            <a href="/book-demo" class="btn btn-orange btn-lg">Book a Free 10-Min Demo</a>
+            <a href="#how-it-works" class="btn btn-outline-light btn-lg">See How It Works</a>
           </div>
-          <ul class="hero-microcopy">
-            <li><span class="check-dot">✓</span> 100% Done-For-You Setup in 7 Days</li>
-            <li><span class="check-dot">✓</span> Simple Phone App Only</li>
-            <li><span class="check-dot">✓</span> No Lock-In Contracts</li>
-            <li><span class="check-dot">✓</span> Founding Partner Offer: 2 of 3 Spots Left</li>
+          <ul class="hero-checks">
+            <li>Done for you in 7 days</li>
+            <li>Works alongside ServiceM8 &amp; Tradify</li>
+            <li>Month-to-month, no lock-in</li>
           </ul>
         </div>
 
-        <div class="hero-visual">
-          <div class="phone-card">
-            <div class="sim-bar">
-              <span class="example-badge">Example Only • Simulated Flow</span>
-              <button type="button" class="sim-trigger-btn" id="sim-trigger-btn">▶ Replay Example Demo</button>
+        <div class="phone-card">
+          <div class="phone-head">
+            <span class="example-pill">Example Only • Simulated SMS</span>
+            <button type="button" class="sim-btn" id="sim-btn">▶ Replay 10-Sec Text</button>
+          </div>
+          <div class="sms-stack">
+            <div class="sms-msg sms-out" id="sim-1">
+              <p>G’day! Sorry I missed your call, I’m up on a roof at the moment. Are you after a repair, Colorbond re-roof, or guttering quote? Flick us your suburb and I’ll give you a bell shortly. — Dave (Example)</p>
+              <span class="sms-meta">Auto-sent in 9 seconds ✓✓</span>
             </div>
-            <div class="phone-top">
-              <div class="missed-call-pill"><span class="pulse-dot"></span> <span id="sim-status">Simulated Call • Inspection Booked</span></div>
-              <span class="au-badge">+61 Number</span>
+            <div class="sms-msg sms-in" id="sim-2">
+              <p>Hey mate, no worries. We’re in Chermside looking for a full Colorbond re-roof quote.</p>
+              <span class="sms-meta">Example Homeowner Reply</span>
             </div>
-            <div class="sms-thread">
-              <div class="sms-bubble sms-out" id="sim-msg-1">
-                <p>G’day! Sorry I missed your call, I’m up on a roof at the moment. Are you after a repair, re-roof, or quote? Flick through your suburb and I’ll call you right back. — Dave (Example)</p>
-                <span class="sms-meta">Auto-sent in 9 seconds ✓✓</span>
-              </div>
-              <div class="sms-bubble sms-in" id="sim-msg-2">
-                <p>Hey Dave, no worries. We’re in Chermside looking for a Colorbond re-roof quote before storm season.</p>
-                <span class="sms-meta">Example Homeowner Reply</span>
-              </div>
-              <div class="sms-bubble sms-out" id="sim-msg-3">
-                <p>Beauty, we’re in Chermside this Thursday. Want me to lock in a free measure &amp; quote for 10am or 2pm?</p>
-                <span class="sms-meta">QuoteLock SMS Assistant</span>
-              </div>
+            <div class="sms-msg sms-out" id="sim-3">
+              <p>Beauty, we’re in Chermside Thursday morning. Want me to lock in a measure &amp; quote for 10am?</p>
+              <span class="sms-meta">TradeLoop Booking Flow</span>
             </div>
-            <div class="phone-footer" id="sim-footer">
-              <div>
-                <span class="footer-label">Example Pipeline Output</span>
-                <strong>Inspection Booked (Thu 10:00 AM)</strong>
-              </div>
-              <span class="job-value">Example: $18,500</span>
-            </div>
+          </div>
+          <div class="phone-foot">
+            <div><small>Example Outcome</small><strong>Inspection Booked (Thu 10am)</strong></div>
+            <span class="amt">Example: $18,500</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip">
-      <div class="container trust-strip-inner">
-        <span class="trust-label">Built for Aussie Tradie Stacks:</span>
-        <div class="trust-pills">
-          <span>ServiceM8 (via Zapier/Make)</span>
-          <span>Tradify (via Zapier/Make)</span>
-          <span>Simpro (via Zapier/Make)</span>
-          <span>+61 Dedicated SMS</span>
-          <span>Built for Spam Act Compliance</span>
+    <!-- Proof Strip -->
+    <section class="proof-strip">
+      <div class="container proof-strip-grid">
+        <div class="proof-stat"><strong>10-Second Text-Back</strong><span>Before callers ring the next roofer on Google</span></div>
+        <div class="proof-stat"><strong>Old Quotes Re-Opened in Week 2</strong><span>Aims to book 2–5 inspections without extra ad spend</span></div>
+        <div class="proof-stat"><strong>Done For You in 7 Days</strong><span>We build everything—you run it from one phone app</span></div>
+      </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">Sound Familiar?</p>
+          <h2>One Missed Call Costs $5,000–$25,000+</h2>
+          <p>When you’re on the tools, missed calls and unchased quotes quietly leak jobs every week.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card pain-card">
+            <h3>You’re on the roof and your phone rings.</h3>
+            <p>By the time you’re down the ladder, they’ve already rung the next roofer on Google.</p>
+          </article>
+          <article class="card pain-card">
+            <h3>You sent a quote three weeks ago.</h3>
+            <p>Still waiting. You’ve been meaning to follow up, but you’re flat out on site.</p>
+          </article>
+          <article class="card pain-card">
+            <h3>Your last Google review was eight months ago.</h3>
+            <p>Happy clients mean to leave a 5-star review, then forget the day after handover.</p>
+          </article>
+          <article class="card pain-card">
+            <h3>You’ve got 40 old quotes sitting in your inbox.</h3>
+            <p>Good work from the past year sitting cold with no idea which homeowners are ready to go.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-light">
+    <!-- 4-Step How It Works -->
+    <section class="section section-soft" id="how-it-works">
       <div class="container">
-        <div class="section-header center">
-          <p class="section-tag">Where Tradies Leak Money</p>
-          <h2>You’re Great on the Tools. Your Admin Shouldn’t Cost You Jobs.</h2>
-          <p class="section-lead">Most Australian roofers and renovators don’t have a lead problem—they have a follow-up problem.</p>
+        <div class="section-head center">
+          <p class="section-label">How It Works</p>
+          <h2>Live in 7 Days. Built For You Start to Finish.</h2>
+          <p>Most software hands you a login and leaves you to figure it out. TradeLoop builds the whole lot for you.</p>
         </div>
-
-        <div class="cards-grid cards-3">
+        <div class="grid-4">
           <article class="card">
-            <div class="icon-box icon-alert"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 2 2 0 0 1 1.72 2v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.42 19.42 0 0 1-3.33-2.67m-2.67-3.34a19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91"/><line x1="23" y1="1" x2="1" y2="23"/></svg></div>
-            <h3>Missed Calls Go Straight to Competitors.</h3>
-            <p>When you’re on a roof or running a site, you can’t answer every call. Homeowners rarely leave voicemails—they just ring the next bloke on Google.</p>
+            <span class="step-num">1</span>
+            <h3>30-Minute Kickoff Call (Day 1)</h3>
+            <p>We grab your logo, ABN details, and old quote list. You don’t need to build anything.</p>
           </article>
           <article class="card">
-            <div class="icon-box icon-alert"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-            <h3>Thousands of Dollars Sit in Cold Quotes.</h3>
-            <p>You spend hours driving out to measure and quote, send the estimate, and get too busy to follow up. Half those jobs go to whoever checked in first.</p>
+            <span class="step-num">2</span>
+            <h3>We Build Everything (Days 2–7)</h3>
+            <p>We register your +61 number, write your SMS templates in your tone, install webchat, and load old quotes.</p>
           </article>
           <article class="card">
-            <div class="icon-box icon-alert"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
-            <h3>Your Best Work Isn’t Winning Google Reviews.</h3>
-            <p>Happy clients forget to leave a review unless you ask them the exact moment the job wraps up.</p>
+            <span class="step-num">3</span>
+            <h3>Week 2 Quick Wins (Days 8–12)</h3>
+            <p>We run a check-in text to your old quotes (aiming for 2–5 early inspections) and turn on review requests.</p>
           </article>
+          <article class="card">
+            <span class="step-num">4</span>
+            <h3>You Stay on the Tools (Ongoing)</h3>
+            <p>One app. Three actions: reply to leads, mark jobs as won, tap to request a review. Monthly report sent to you.</p>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top:32px;">
+          <a href="/how-it-works" class="btn btn-charcoal btn-lg">See the Full 30-Day Rollout</a>
         </div>
       </div>
     </section>
 
-    <!-- Visual Showcase Clearly Marked Example Only -->
-    <section class="section blueprint-bg">
+    <!-- 6 Features -->
+    <section class="section section-white" id="features">
       <div class="container">
-        <div class="section-header center">
-          <p class="section-tag tag-light">Inside Your QuoteLock Phone App</p>
-          <h2>Visual Quote Pipeline &amp; Google Review Visibility Engine</h2>
-          <p class="section-lead" style="color:var(--text-light-muted);">Illustrative preview of how your quote pipeline and review requests look inside the mobile app.</p>
+        <div class="section-head center">
+          <p class="section-label">What You Get</p>
+          <h2>Six Practical Tools That Keep Your Quote Calendar Full</h2>
         </div>
-
-        <div class="showcase-grid">
-          <div class="ui-window">
-            <div class="ui-window-head">
-              <div class="window-dots"><span></span><span></span><span></span></div>
-              <span class="example-badge">Example Only • Mock Pipeline Data</span>
-            </div>
-            <div class="kanban-cols">
-              <div class="kanban-col">
-                <div class="kanban-col-title">Missed Call Saved</div>
-                <div class="kanban-card"><strong>Sample: Re-Roof</strong><span>Est. $18,500</span></div>
-                <div class="kanban-card"><strong>Sample: Guttering</strong><span>Est. $6,400</span></div>
-              </div>
-              <div class="kanban-col">
-                <div class="kanban-col-title">14-Day Chase Active</div>
-                <div class="kanban-card"><strong>Sample: Home Reno</strong><span>Est. $34,000</span></div>
-                <div class="kanban-card"><strong>Sample: Metal Roof</strong><span>Est. $22,800</span></div>
-              </div>
-              <div class="kanban-col">
-                <div class="kanban-col-title">Synced via Zapier/Make</div>
-                <div class="kanban-card won"><strong>Sample: Tile → Tin</strong><span>Example • $26,200</span></div>
-                <div class="kanban-card won"><strong>Sample: Kitchen Reno</strong><span>Example • $41,000</span></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="ui-window">
-            <div class="ui-window-head">
-              <div class="window-dots"><span></span><span></span><span></span></div>
-              <span class="example-badge">Example Only • Illustrative Layout</span>
-            </div>
-            <div class="mappack-card">
-              <div class="mappack-row top-rank">
-                <div>
-                  <strong>Example Roofing Co. (Mock)</strong>
-                  <span class="stars">★★★★★ 4.9 (Illustrative Review Target)</span>
-                </div>
-                <span class="rank-badge">Example</span>
-              </div>
-              <div class="mappack-row">
-                <div><strong>Competitor Example A</strong><span class="stars">★★★★☆ 4.3</span></div>
-              </div>
-              <div class="mappack-row" style="margin-bottom:0;">
-                <div><strong>Competitor Example B</strong><span class="stars">★★★★☆ 4.1</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="container">
-        <div class="section-header center">
-          <p class="section-tag">How QuoteLock Works For You</p>
-          <h2>A Complete Front-End Sales Engine—Set Up For You in One Week.</h2>
-        </div>
-        <div class="cards-grid cards-2">
+        <div class="grid-3">
           <article class="card">
-            <div class="feature-top"><span class="step-badge">Feature 01</span><div class="icon-box icon-brand">10s</div></div>
-            <h3>10-Second Missed-Call Text-Back</h3>
-            <p>When you miss a call, QuoteLock instantly texts the homeowner from your dedicated +61 number using your natural tone, capturing their suburb and job details.</p>
-            <a href="/how-it-works" class="card-link">Preview the 10-second SMS script →</a>
+            <div class="feat-icon">10s</div>
+            <h3>Missed-Call Text-Back</h3>
+            <p>Texts missed callers in 10 seconds with your business name to grab their suburb and job details.</p>
+            <p class="outcome-line">Never lose a caller while you’re up on the roof.</p>
           </article>
           <article class="card">
-            <div class="feature-top"><span class="step-badge">Feature 02</span><div class="icon-box icon-brand">14D</div></div>
+            <div class="feat-icon">14d</div>
             <h3>Automated Quote Follow-Up</h3>
-            <p>Friendly, human-sounding SMS and email nudges check in with homeowners over 14 days until they book in or give you an answer.</p>
-            <a href="/how-it-works" class="card-link">See the 14-day follow-up cadence →</a>
+            <p>A 14-day SMS and email check-in sequence runs automatically after every quote you send.</p>
+            <p class="outcome-line">Your cold quotes get chased—without lifting a finger.</p>
           </article>
           <article class="card">
-            <div class="feature-top"><span class="step-badge">Feature 03</span><div class="icon-box icon-brand">$$$</div></div>
-            <h3>Old Quote Reactivation</h3>
-            <p>In Week 2, we upload your old unclosed estimates from the past 12 months and send a targeted check-in campaign—aiming to book extra inspections without extra ad spend.</p>
-            <a href="/pricing" class="card-link">Check conservative ROI calculator →</a>
+            <div class="feat-icon">DBR</div>
+            <h3>Database Reactivation</h3>
+            <p>We text your unclosed quotes from the last 6–24 months to re-open live jobs.</p>
+            <p class="outcome-line">Turn your old quote list into booked inspections.</p>
           </article>
           <article class="card">
-            <div class="feature-top"><span class="step-badge">Feature 04</span><div class="icon-box icon-brand">5★</div></div>
-            <h3>1-Tap Google Review Booster</h3>
-            <p>Finished a roof replacement or home renovation? Tap one button on your mobile app to text the client a direct link to leave a Google review.</p>
-            <a href="/integrations" class="card-link">See Zapier &amp; Make integrations →</a>
+            <div class="feat-icon">5★</div>
+            <h3>1-Tap Google Review Requests</h3>
+            <p>Mark a job complete and tap once on your phone to send a direct Google review link.</p>
+            <p class="outcome-line">More 5-star reviews. Higher on Google. More free leads.</p>
+          </article>
+          <article class="card">
+            <div class="feat-icon">App</div>
+            <h3>Unified Inbox &amp; Mobile App</h3>
+            <p>SMS, Facebook messages, website chats, and emails land in one tidy phone app.</p>
+            <p class="outcome-line">One app. Every message. Never miss a conversation.</p>
+          </article>
+          <article class="card">
+            <div class="feat-icon">24/7</div>
+            <h3>Booking Assistant (Growth+)</h3>
+            <p>Qualifies suburb, job type, and urgency via SMS/webchat and books inspections into your calendar.</p>
+            <p class="outcome-line">Your business keeps quoting while you sleep.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Conservative 4-Slider ROI Calculator -->
-    <section class="section section-light">
+    <!-- Integration Strip -->
+    <section class="section section-soft">
       <div class="container">
-        <div class="roi-box">
-          <div class="roi-controls">
-            <p class="section-tag tag-light">Conservative Revenue Estimator</p>
-            <h3>Estimate What Saved Calls Could Mean for Your Crew</h3>
-            <p>Filter out spam and non-leads to see a realistic monthly impact based on your own numbers.</p>
-            <div class="slider-grid">
-              <div class="slider-group">
-                <div class="slider-head"><label for="calc-calls">Missed Calls / Week</label><span class="slider-val" id="calc-calls-val">4 / week</span></div>
-                <input type="range" id="calc-calls" min="1" max="15" value="4" />
-              </div>
-              <div class="slider-group">
-                <div class="slider-head"><label for="calc-genuine">% Genuine Job Leads</label><span class="slider-val" id="calc-genuine-val">40%</span></div>
-                <input type="range" id="calc-genuine" min="20" max="80" step="5" value="40" />
-              </div>
-              <div class="slider-group">
-                <div class="slider-head"><label for="calc-win">% Recovered &amp; Won</label><span class="slider-val" id="calc-win-val">20%</span></div>
-                <input type="range" id="calc-win" min="10" max="50" step="5" value="20" />
-              </div>
-              <div class="slider-group">
-                <div class="slider-head"><label for="calc-value">Avg. Job Value (AUD)</label><span class="slider-val" id="calc-value-val">$15,000</span></div>
-                <input type="range" id="calc-value" min="3000" max="45000" step="1000" value="15000" />
-              </div>
-            </div>
+        <div class="integration-box">
+          <div>
+            <p class="section-label" style="color:#fdba74;">No Software Double-Handling</p>
+            <h2 style="margin-bottom:10px;">Works Alongside ServiceM8, Tradify, and Simpro</h2>
+            <p>Those tools run your crew scheduling and invoicing once a client says yes. TradeLoop sits in front of them—catching missed calls and chasing quotes. When you mark a quote as Won, it syncs via Zapier, Make, or webhooks straight into your job software.</p>
           </div>
-          <div class="roi-result">
-            <div>
-              <span class="roi-metric-label">Illustrative Gross Annual Job Revenue</span>
-              <div class="roi-big-number" id="calc-annual">$252,000</div>
-              <div class="roi-sub-stats">
-                <div><strong id="calc-monthly">$21,000/mo</strong><span>Gross Job Revenue</span></div>
-                <div><strong id="calc-jobs">~1.4 jobs/mo</strong><span>Estimated Extra Jobs</span></div>
-              </div>
-              <p class="roi-disclaimer">Illustrative estimate only (gross revenue before materials, labour, GST, and usage fees). Actual results vary by business.</p>
-            </div>
-            <a href="/pricing" class="btn btn-primary btn-block">View Plans from $297/mo ex-GST →</a>
+          <div class="tool-badges">
+            <span>ServiceM8</span>
+            <span>Tradify</span>
+            <span>Simpro</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="cta-banner blueprint-bg">
-      <div class="container cta-banner-inner">
-        <p class="eyebrow">Founding Partner Offer: 2 of 3 Spots Left</p>
-        <h2>Ready to Stop Leaving Money on the Table?</h2>
-        <p>Book a quick, zero-pressure 10-minute screen share. We’ll call your phone live to show you how QuoteLock saves missed leads in real time.</p>
-        <a href="/book-demo" class="btn btn-primary btn-lg">Book My 10-Minute Demo Now →</a>
+    <!-- Pricing Preview -->
+    <section class="section section-white" id="pricing">
+      <div class="container">
+        <div class="section-head center">
+          <p class="section-label">Simple Monthly Plans</p>
+          <h2>One Extra Job Pays for the Whole Year</h2>
+          <p>All plans are month-to-month with 14 days’ notice. Growth ($497/mo + GST) pays for itself many times over if it recovers just one roof job a quarter.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <h3>Foundation</h3>
+              <div><span class="price-val">$297</span> <span class="price-term">/mo + GST</span></div>
+              <p class="setup-note">+ $500 setup fee (+ GST)</p>
+              <p class="best-for">Best for: Solo operators losing calls</p>
+            </div>
+            <ul class="pricing-list">
+              <li>Mobile app + unified inbox</li>
+              <li>+61 number + 10-sec missed-call text-back</li>
+              <li>Automated Google review requests</li>
+              <li>Basic job pipeline</li>
+            </ul>
+            <a href="/book-demo?plan=Foundation" class="btn btn-charcoal btn-block">Book a Free 10-Min Demo</a>
+          </article>
+
+          <article class="pricing-card pricing-popular">
+            <div class="popular-tag">Most Popular</div>
+            <div class="pricing-head">
+              <h3>Growth</h3>
+              <div><span class="price-val">$497</span> <span class="price-term">/mo + GST</span></div>
+              <p class="setup-note">+ $997 setup (waived for Founding Partners)</p>
+              <p class="best-for">Best for: Builders with cold quotes piling up</p>
+            </div>
+            <ul class="pricing-list">
+              <li>Everything in Foundation, plus:</li>
+              <li>Full pipeline + 14-day quote follow-up</li>
+              <li>Quarterly database reactivation</li>
+              <li>24/7 Webchat &amp; SMS booking assistant</li>
+            </ul>
+            <a href="/book-demo?plan=Growth" class="btn btn-orange btn-block">Lock In a Founding Partner Spot</a>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <h3>Scale</h3>
+              <div><span class="price-val">$997</span> <span class="price-term">/mo + GST</span></div>
+              <p class="setup-note">+ $1,500 setup fee (+ GST)</p>
+              <p class="best-for">Best for: Scaling firms wanting hands-off growth</p>
+            </div>
+            <ul class="pricing-list">
+              <li>Everything in Growth, plus:</li>
+              <li>Voice receptionist (250 mins/mo; $0.75/min extra)</li>
+              <li>Monthly &amp; seasonal quote reactivation</li>
+              <li>Paid ads management (client pays ad spend)</li>
+            </ul>
+            <a href="/book-demo?plan=Scale" class="btn btn-charcoal btn-block">Book a Free 10-Min Demo</a>
+          </article>
+        </div>
+
+        <p class="gst-note">All prices + GST. SMS, call, and AI usage billed separately at standard rates. <a href="/pricing" style="color:var(--orange-hover); text-decoration:underline;">Compare full tier table →</a></p>
+
+        <div class="partner-banner">
+          <p><strong>Founding Partner Offer (2 of 3 spots left):</strong> We’re onboarding our first 3 roofing &amp; renovation businesses this month. Setup fee waived on Growth in exchange for a short video testimonial and Google review once your first inspections are booked.</p>
+          <a href="/book-demo?plan=Growth" class="btn btn-orange btn-sm">Lock In a Founding Partner Spot</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core 5 FAQs -->
+    <section class="section section-soft" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head center">
+          <p class="section-label">Common Questions</p>
+          <h2>Straight Answers Before We Hop on a Call</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true"><span>I already use ServiceM8 / Tradify — do I need to change anything?</span><span class="faq-icon">+</span></button>
+            <div class="faq-answer"><p>No. TradeLoop sits in front of ServiceM8, Tradify, or Simpro and connects via Zapier, Make, or webhooks so confirmed inspections and won jobs flow into your existing workflow.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>I’m already flat out with work — why would I need this?</span><span class="faq-icon">+</span></button>
+            <div class="faq-answer"><p>This keeps your pipeline full 3 months from now. Quiet patches happen when you’re too flat out today to chase quotes or answer missed calls.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>I’m not tech-savvy.</span><span class="faq-icon">+</span></button>
+            <div class="faq-answer"><p>We build everything for you. You send and reply to texts on your phone app just like normal.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>Will the automated messages sound robotic?</span><span class="faq-icon">+</span></button>
+            <div class="faq-answer"><p>We write every message in your tone, with your name and business name. It sounds like you stepped off the ladder and flicked them a quick text.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false"><span>How fast can you get it running?</span><span class="faq-icon">+</span></button>
+            <div class="faq-answer"><p>Most clients are live within 7 working days of their kickoff call (including the 24–48 hour carrier approval for your +61 number).</p></div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:24px;">
+          <a href="/faq" class="btn btn-outline-dark btn-sm">Read All 18 FAQs (Pricing, Data &amp; Privacy) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="band-dark cta-band">
+      <div class="container">
+        <h2>One Job Pays for the Whole Year. Let’s Book That Inspection.</h2>
+        <p>Setup fee waived for our first 3 Founding Partner businesses onboarded this month (2 of 3 spots left).</p>
+        <a href="/book-demo" class="btn btn-orange btn-lg">Book a Free 10-Min Demo</a>
       </div>
     </section>
   </main>
@@ -296,34 +345,29 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="/" class="logo"><span class="logo-text">Quote<span>Lock</span></span></a>
-          <p class="footer-trust">
-            Done-for-you lead capture &amp; quote follow-up for Australian roofers and home renovators.<br />
-            <strong>ABN:</strong> [Insert Registered ABN] • <strong>Phone:</strong> [+61 4XX XXX XXX]<br />
-            <strong>Email:</strong> [hello@quotelock.com.au]
-          </p>
+          <a href="/" class="logo"><span class="logo-text">Trade<span>Loop</span></span></a>
+          <p class="footer-meta">Every lead loops back into a booked job.<br />Serving QLD, VIC &amp; NSW Roofers and Renovators.<br /><strong>ABN / Entity:</strong> [Insert Registered Details] • <strong>Email:</strong> [hello@tradeloop.com.au]</p>
         </div>
-        <div class="footer-col-links">
-          <h4>Platform</h4>
+        <div class="footer-links">
+          <h4>Website</h4>
           <a href="/">Home</a>
           <a href="/how-it-works">How It Works</a>
-          <a href="/integrations">ServiceM8, Tradify &amp; Simpro</a>
-          <a href="/pricing">Pricing &amp; ROI</a>
+          <a href="/pricing">Pricing</a>
+          <a href="/faq">FAQ</a>
         </div>
-        <div class="footer-col-links">
-          <h4>Get Started</h4>
-          <a href="/book-demo">Book a 10-Min Demo</a>
-          <a href="/faq">FAQ &amp; Spam Act Info</a>
-          <a href="/privacy">Privacy Policy (AU)</a>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="/book-demo">Book a Free 10-Min Demo</a>
+          <a href="/about">About &amp; Contact</a>
+          <a href="/privacy">Privacy Policy &amp; Terms</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; <span data-year></span> QuoteLock Australia. All rights reserved.</span>
-        <span>Built for Australian Spam Act Compliance • Prices AUD ex-GST</span>
+        <span>&copy; <span data-year></span> TradeLoop. Every lead loops back into a booked job.</span>
+        <span>Built for Australian Spam Act Compliance</span>
       </div>
     </div>
   </footer>
-
   <script src="/script.js" defer></script>
 </body>
 </html>
